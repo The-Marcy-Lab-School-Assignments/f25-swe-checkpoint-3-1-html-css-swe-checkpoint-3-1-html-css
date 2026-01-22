@@ -17,3 +17,223 @@ img {
 }
 
 /* Add your styles below */
+
+body {
+  background-color: black;
+  text-align: center;
+
+
+}
+
+header {
+  padding: 10px;
+  border-bottom: 1px solid #f5f5f5;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+section {
+  display: grid;
+  padding: 40px;
+  gap: 40px;
+}
+
+div {
+  display: flex;
+  gap: 10px;
+
+  margin-inline-start: 100px;
+  margin-inline-end: 100px;
+}
+
+#sub {
+  display: flex;
+  gap: 5px;
+
+}
+
+#ada {
+  max-width: 300px;
+  border-radius: 50%;
+  gap: 40px;
+  max-width: 300px;
+  margin-inline: auto;
+
+}
+
+#logo {
+  margin: 5px;
+  width: 100px;
+  padding: 10px;
+  gap: 15px;
+}
+
+#cat {
+  padding: 40px;
+  gap: 40;
+}
+
+li {
+  font-family: arial, san-serif;
+  color: #f5f5f5;
+
+}
+
+p {
+  font-family: arial, san-serif;
+  color: #f5f5f5;
+  line-height: 1.5;
+
+  margin-inline-start: 100px;
+  margin-inline-end: 100px;
+}
+
+figcaption {
+  font-family: arial, san-serif;
+  color: #f5f5f5;
+}
+
+nav {
+  gap: 15px;
+  padding: 10px;
+  display: flex;
+}
+
+nav>a {
+  color: #f5f5f5;
+  font-family: arial, san-serif;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav>a:hover {
+  text-decoration: underline;
+}
+
+h1 {
+  font-weight: bold;
+  font-family: arial, san-serif;
+  gap: 10px;
+  color: #f5f5f5;
+
+  display: flex;
+  margin-inline-start: 100px;
+  margin-inline-end: 100px;
+}
+
+#top {
+  padding: 20px;
+  gap: 10px;
+
+}
+
+.number {
+  font-weight: bold;
+
+}
+
+@media (min-width: 576px) {
+  section {
+    grid-template-columns: repeat(1, 1fr);
+  }
+}
+
+@media (min-width: 768px) {
+  section {
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 20px;
+  }
+
+  .box {
+    position: relative;
+  }
+
+  .text {
+    position: absolute;
+
+    top: 75px;
+    margin-inline-start: auto;
+
+  }
+
+  .name {
+    position: absolute;
+
+    top: 5px;
+    margin-inline-start: auto;
+
+  }
+
+  .subtext {
+    position: absolute;
+
+    top: 50px;
+    margin-inline-start: auto;
+
+  }
+
+  p {
+    margin-inline-start: 10px;
+    margin-inline-end: 10px;
+    font-size: small;
+
+  }
+
+  div {
+    margin-inline-end: auto;
+
+  }
+
+}
+
+@media (min-width: 992px) {
+  section {
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 20px;
+  }
+
+  .box {
+    position: relative;
+  }
+
+  .text {
+    position: absolute;
+
+    top: 75px;
+    margin-inline-start: auto;
+
+  }
+
+  .name {
+    position: absolute;
+
+    top: 5px;
+    margin-inline-start: auto;
+
+  }
+
+  .subtext {
+    position: absolute;
+
+    top: 50px;
+    margin-inline-start: auto;
+
+  }
+
+  p {
+    margin-inline-start: 10px;
+    margin-inline-end: 10px;
+
+    max-width: 500px;
+  }
+
+  div {
+    margin-inline-end: auto;
+
+  }
+
+}
